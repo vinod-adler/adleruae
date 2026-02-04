@@ -1,0 +1,35 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('current_openings', function (Blueprint $table) {
+            $table->id();
+            $table->string('name')->nullable();
+            $table->string('location')->nullable();
+            $table->string('experience')->nullable();
+            $table->string('salary')->nullable();
+            $table->string('position')->nullable();
+            $table->text('description')->nullable();
+            $table->text('criteria')->nullable();
+            $table->enum('status', ['active', 'inactive'])->default('active');
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('current_opening');
+    }
+};

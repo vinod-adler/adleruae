@@ -1,0 +1,46 @@
+/* email-style.css
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    color: #444444;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.email-wrapper {
+    width: 600px;
+    margin: 0 auto;
+}
+
+.email-header {
+    background-color: white;
+    height: 70px;
+    text-align: center;
+}
+
+.site-logo {
+    height: 90px;
+    padding-top: 16px;
+    vertical-align: middle;
+}
+
+.email-body {
+    background-color: #ffffff;
+    padding: 50px 54px;
+}
+
+.email-body p {
+    margin: 0 0 14px 0;
+    font-family: Arial, sans-serif;
+}
+
+.email-footer {
+    height: 45px;
+    background-color: #dddddd;
+    text-align: center;
+    font-size: 11px;
+    color: #888888;
+    font-family: Arial, sans-serif;
+} */

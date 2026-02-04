@@ -1,0 +1,168 @@
+/* Page */
+.jobs-page {
+    background: #f8f9fc;
+}
+
+/* LEFT */
+.job-left {
+    background: #fff;
+    padding: 40px;
+    border-radius: 22px;
+}
+
+/* Pill */
+.title-pill {
+    background: #fde7f3;
+    color: #c552a0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Heading */
+.jobs-left-heading {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.jobs-left-heading span {
+    color: #c552a0;
+}
+
+.jobs-left-subtext {
+    color: #6b7280;
+    max-width: 480px;
+    margin: 15px 0 30px;
+}
+
+/* RIGHT FORM */
+.contact-form-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* Inputs */
+.form-control , .form-select {
+    padding: 13px 14px;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.form-control:focus , .form-select:focus {
+    border-color: #c552a0;
+    box-shadow: 0 0 0 3px rgba(197, 82, 160, 0.15);
+}
+
+/* Buttons */
+.btn-purple {
+    background: #c552a0;
+    color: #fff;
+    border: none;
+}
+
+.btn-purple:hover {
+    background: #a84486;
+    color: #fff;
+}
+
+.btn-outline-purple {
+    border: 1px solid #c552a0;
+    color: #c552a0;
+}
+
+.btn-outline-purple:hover {
+    background: #c552a0;
+    color: #fff;
+}
+
+.contact-submit-btn {
+    background: #c552a0;
+    color: #fff;
+    padding: 12px 34px;
+    border-radius: 30px;
+    border: none;
+}
+
+.contact-submit-btn:hover {
+    background: #a84486;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .jobs-left-heading {
+        font-size: 26px;
+    }
+
+    .job-left,
+    .contact-form-box {
+        padding: 28px;
+    }
+}
+
+/*job list */
+/* Card base */
+.job-post-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    transition: all 0.25s ease;
+}
+
+/* Hover card */
+.job-post-card:hover {
+    background: #fde7f3;
+    border-color: #c552a0;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+/* Apply pill */
+.apply-pill {
+    background: #fde7f3;
+    color: #c552a0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: none;
+    transition: all 0.25s ease;
+}
+
+/* Change pill on card hover */
+.job-post-card:hover .apply-pill {
+    background: #ffffff;
+    color: #c552a0;
+}
+
+/* Optional: title hover */
+.job-post-card:hover .job-title {
+    color: #c552a0;
+}
+
+
+.pagination {
+    gap: 8px;
+}
+
+.page-link {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c552a0;
+    background: #fde7f3;
+
+}
+
+.page-item.active .page-link {
+    background: #fde7f3;
+    border-color: #0b0d3b;
+    color: #fff;
+}
+
+

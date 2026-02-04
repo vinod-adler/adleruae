@@ -1,0 +1,9 @@
+User-agent: *
+allow: /
+Disallow: /author/
+Disallow: /tag/
+Disallow: /category/
+Disallow: /page/
+Allow: /
+
+Sitemap: https://adlertalent.com/sitemap_index.xml

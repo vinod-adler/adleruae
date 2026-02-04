@@ -1,0 +1,134 @@
+.ck-powered-by {
+    display: none !important;
+}
+.required {
+	color: red !important;
+}
+.modal {
+    z-index: 1050; 
+}
+.m0 {
+	margin: 0 !important;
+}
+.custom-container {
+	margin-top: 3rem;
+}
+
+.paginate_button {
+	border-radius: 0 !important;
+}
+
+.status-button {
+	color: white;
+	padding: 5px;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.active-status {
+	background-color: green;
+}
+
+.inactive-status {
+	background-color: red;
+}
+
+/* Sidebar toggle logic */
+.wrapper.active .sidebar {
+	margin-left: -250px;
+	transition: margin 0.3s ease-in-out;
+}
+
+/* Topbar user styling */
+.topbar .dropdown a {
+	max-width: 220px;
+	display: inline-flex;
+	align-items: center;
+}
+
+.topbar .dropdown a span {
+	max-width: 150px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.topbar .dropdown a i.fa-chevron-down {
+	font-size: 12px;
+	margin-left: 6px;
+}
+.form-control {
+	border: 1px solid #ccc !important;
+	box-shadow: none !important;
+}
+.work-fun-image {
+	width: 100px;
+	height: auto;
+  }
+  .btn-update-workfun {
+	font-size: 18px;
+  }
+
+  /* Custom container for horizontal scrolling */
+.table-scroll {
+    overflow-x: auto;
+}
+
+/* Jobs table styling */
+.jobs-table {
+    table-layout: fixed;
+    width: 100%;
+}
+
+/* Column width styling */
+.col-id {
+    width: 5px;
+}
+.col-mandate {
+    width: 150px;
+}
+.col-experience {
+    width: 100px;
+}
+.col-location {
+    width: 150px;
+}
+.col-positions {
+    width: 100px;
+}
+.col-description {
+    width: 350px;
+}
+.col-criteria {
+    width: 350px;
+}
+.col-status {
+    width: 100px;
+}
+.col-action {
+    width: 120px;
+}
+
+/* Text overflow handling for long content */
+.ellipsis-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.badge-success-pastel {
+    background-color: #a8e6cf; 
+    color: #2e7d32;          
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;      
+    font-weight: 500;
+}
+
+.badge-danger-pastel {
+    background-color: #ffb3b3; 
+    color: #b71c1c;            
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-weight: 500;
+}
